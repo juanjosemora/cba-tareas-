@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBA Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>CBA Task Manager</h1>
+
+        <div id="auth">
+
+            <h2>Inicio de Sesión</h2>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Correo electrónico"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Contraseña"
+            >
+
+            <button id="btnRegister">
+                Registrarse
+            </button>
+
+            <button id="btnLogin">
+                Iniciar Sesión
+            </button>
+
+        </div>
+
+        <div id="panel" style="display:none;">
+
+            <hr>
+
+            <h2>Dashboard</h2>
+
+            <button id="logout">
+                Cerrar Sesión
+            </button>
+
+            <h3>Gestión de Proyectos</h3>
+
+            <input
+                type="text"
+                id="nombreProyecto"
+                placeholder="Nombre del proyecto"
+            >
+
+            <button id="crearProyecto">
+                Crear Proyecto
+            </button>
+
+            <ul id="listaProyectos"></ul>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
